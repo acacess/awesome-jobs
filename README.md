@@ -13,6 +13,9 @@ This list includes oversea job hunting resources.
 - By: Private
 
 [NormadList](http://nomadlist.com)
+
+[Tivrin](https://tivrin.com)
+- By: Private
 - By: Private
 
 ---
