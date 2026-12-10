@@ -9,6 +9,10 @@ This list includes oversea job hunting resources.
 [Indeed](https://indeed.com)
 - By: Private
 
+[CareerBoom](https://careerboom.ai)
+- By: Private
+- Intro: AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
+
 [Grassdoor](https://grassdoor.com)
 - By: Private
 
